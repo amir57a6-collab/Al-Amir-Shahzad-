@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Thread | Modern Clothing Store</title>
+    <meta
+      name="description"
+      content="Urban Thread: premium modern clothing for men and women. Shop curated essentials, streetwear, and seasonal collections."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home">Urban Thread</a>
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+          <a href="#shop">Shop</a>
+          <a href="#collections">Collections</a>
+          <a href="#features">Why Us</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#newsletter">Newsletter</a>
+        </nav>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div>
+            <span class="pill">New Season 2026</span>
+            <h1>Modern Clothing Designed for Everyday Confidence</h1>
+            <p>
+              Discover premium fabrics, clean silhouettes, and statement pieces built for your lifestyle.
+              From street-ready staples to elevated essentials, your perfect fit starts here.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-primary">Shop Now</a>
+              <a href="#collections" class="btn btn-ghost">Explore Collections</a>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong>120k+</strong>
+                <span>Happy Customers</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Average Rating</span>
+              </div>
+              <div>
+                <strong>48h</strong>
+                <span>Express Delivery</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img
+              src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=80"
+              alt="Stylish modern clothing display"
+            />
+            <div class="floating-tag">Premium Quality</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="collections">
+        <div class="container">
+          <div class="section-header">
+            <h2>Featured Collections</h2>
+            <p>Curated drops for every mood and season.</p>
+          </div>
+          <div class="collection-grid">
+            <article class="collection-card">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="Minimal essentials collection" />
+              <div>
+                <h3>Minimal Essentials</h3>
+                <p>Clean cuts and timeless neutrals for everyday wear.</p>
+              </div>
+            </article>
+            <article class="collection-card">
+              <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=800&q=80" alt="Urban streetwear collection" />
+              <div>
+                <h3>Urban Streetwear</h3>
+                <p>Bold fits, oversized layers, and trend-forward style.</p>
+              </div>
+            </article>
+            <article class="collection-card">
+              <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Tailored smartwear collection" />
+              <div>
+                <h3>Smart Tailored</h3>
+                <p>Refined formalwear with modern comfort and attitude.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="shop">
+        <div class="container">
+          <div class="section-header row">
+            <div>
+              <h2>Best Sellers</h2>
+              <p>Shop our top-rated pieces loved by thousands.</p>
+            </div>
+            <div class="filters" role="tablist" aria-label="Product filter">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="men">Men</button>
+              <button class="filter-btn" data-filter="women">Women</button>
+              <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <article class="product-card" data-category="men">
+              <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=900&q=80" alt="Men's oversized hoodie" />
+              <h3>Oversized Hoodie</h3>
+              <p>Soft fleece, relaxed fit.</p>
+              <div class="product-meta"><strong>$79</strong><button>Add to Cart</button></div>
+            </article>
+            <article class="product-card" data-category="women">
+              <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Women's long trench coat" />
+              <h3>Classic Trench Coat</h3>
+              <p>Water resistant, premium lining.</p>
+              <div class="product-meta"><strong>$129</strong><button>Add to Cart</button></div>
+            </article>
+            <article class="product-card" data-category="accessories">
+              <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80" alt="Leather crossbody bag" />
+              <h3>Leather Crossbody</h3>
+              <p>Compact, durable, elegant.</p>
+              <div class="product-meta"><strong>$69</strong><button>Add to Cart</button></div>
+            </article>
+            <article class="product-card" data-category="women">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Women's knit sweater" />
+              <h3>Cozy Knit Sweater</h3>
+              <p>Breathable blend for all-day comfort.</p>
+              <div class="product-meta"><strong>$59</strong><button>Add to Cart</button></div>
+            </article>
+            <article class="product-card" data-category="men">
+              <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=80" alt="Men's tapered joggers" />
+              <h3>Tapered Joggers</h3>
+              <p>Stretch fit with tapered ankle.</p>
+              <div class="product-meta"><strong>$49</strong><button>Add to Cart</button></div>
+            </article>
+            <article class="product-card" data-category="accessories">
+              <img src="https://images.unsplash.com/photo-1467043198406-dc953a3defa0?auto=format&fit=crop&w=900&q=80" alt="Modern sunglasses" />
+              <h3>Edge Sunglasses</h3>
+              <p>UV-protected polarized lenses.</p>
+              <div class="product-meta"><strong>$39</strong><button>Add to Cart</button></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="features">
+        <div class="container feature-grid">
+          <article>
+            <h3>Premium Materials</h3>
+            <p>We source high-quality fabrics and sustainable blends for comfort and longevity.</p>
+          </article>
+          <article>
+            <h3>Fast Global Shipping</h3>
+            <p>Orders ship within 24 hours with tracked delivery and easy returns.</p>
+          </article>
+          <article>
+            <h3>Secure Payments</h3>
+            <p>Checkout safely with trusted payment gateways and encrypted transactions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-header">
+            <h2>What Customers Say</h2>
+            <p>Real feedback from our fashion community.</p>
+          </div>
+          <div class="review-grid">
+            <blockquote>
+              “Quality is incredible and the fit is exactly what I wanted. Delivery was super fast!”
+              <cite>— Sara K.</cite>
+            </blockquote>
+            <blockquote>
+              “Urban Thread became my go-to store for both casual and smart outfits.”
+              <cite>— Daniel M.</cite>
+            </blockquote>
+            <blockquote>
+              “The accessories are stylish and affordable. Highly recommended.”
+              <cite>— Lina A.</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="newsletter">
+        <div class="container newsletter">
+          <div>
+            <h2>Get 10% Off Your First Order</h2>
+            <p>Subscribe for exclusive drops, seasonal offers, and styling tips.</p>
+          </div>
+          <form id="newsletterForm">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p id="newsletterMessage" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> Urban Thread. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
